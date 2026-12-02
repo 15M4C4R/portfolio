@@ -1,0 +1,52 @@
+# Dependencias
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Archivos de entorno y secretos (NUNCA subir a Git)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.pem
+*.key
+
+# Compilación y builds (TypeScript, Vite, Express)
+dist/
+build/
+out/
+*.tsbuildinfo
+
+# Logs y temporales
+logs/
+*.log
+tmp/
+temp/
+
+# Datos locales de Docker (si llegaras a usar bind mounts para BD)
+data/
+mysql_data/
+redis_data/
+
+# Testing y cobertura
+coverage/
+playwright-report/
+test-results/
+
+# Editores e IDEs (VS Code, JetBrains, etc.)
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+
+# Sistema operativo (Linux / macOS / Windows)
+.DS_Store
+Thumbs.db
+*~
+
+# Archivos privados
+Documentos/
